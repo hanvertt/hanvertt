@@ -30,7 +30,6 @@ GitHub stats
     </picture>
   </a>
 </p><p align="center">
-  <strong>Open to remote and freelance work</strong><br>
   <sub>Application security · Backend development · IT support</sub><br>
   <a href="https://github.com/hanvertt?tab=repositories">Browse my repositories ↗</a>
 </p>
